@@ -99,3 +99,4 @@ run_id,started_utc,finished_utc,status,session_date,api_calls,notes
 20261226T032001Z-primary,2026-12-26T03:20:01+00:00,2026-12-26T03:20:01+00:00,already_done,2026-12-24,0,session 2026-12-24 already processed
 20261226T103305Z-backup,2026-12-26T10:33:05+00:00,2026-12-26T10:33:05+00:00,already_done,2026-12-24,0,session 2026-12-24 already processed
 20261229T045445Z-primary,2026-12-29T04:54:45+00:00,2026-12-29T04:57:49+00:00,ok,2026-12-28,15,vix: latest value is from 2026-12-24
+20261229T113339Z-backup,2026-12-29T11:33:39+00:00,2026-12-29T11:33:39+00:00,already_done,2026-12-28,0,session 2026-12-28 already processed
